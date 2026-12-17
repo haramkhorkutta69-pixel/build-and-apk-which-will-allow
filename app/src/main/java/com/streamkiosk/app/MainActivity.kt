@@ -89,6 +89,9 @@ class MainActivity : AppCompatActivity() {
 
         if (config.targetUrl.isNotEmpty()) {
             loadConfiguredUrl(force = false)
+        } else {
+            binding.offlineDetail.text = "No URL configured yet. Tap Admin to add your URL."
+            binding.offlineOverlay.visibility = View.VISIBLE
         }
         binding.webView.onResume()
         binding.webView.resumeTimers()
@@ -377,7 +380,15 @@ class MainActivity : AppCompatActivity() {
 
             // Block external app schemes (intent://, market://, mailto:, tel:, etc.) -> Never leave app.
             if (scheme !in ALLOWED_SCHEMES) {
-                return true
+                if (config.blockExternalApps) {
+                    return true
+                }
+                return try {
+                    startActivity(Intent(Intent.ACTION_VIEW, uri))
+                    true
+                } catch (_: Exception) {
+                    true
+                }
             }
 
             // Block main-frame redirects to ad / popunder domains.
