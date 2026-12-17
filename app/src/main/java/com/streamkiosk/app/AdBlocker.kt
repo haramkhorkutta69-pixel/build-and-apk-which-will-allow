@@ -229,7 +229,6 @@ class AdBlocker(private val context: Context) {
                         '[id^="div-gpt-ad"]',
                         '[class*="ad-banner"]',
                         '[class*="ad-slot"]',
-                        '[class*="ad-wrapper"]:not(:has(video))',
                         '[data-ad-slot]',
                         '[data-google-query-id]',
                         'iframe[src*="doubleclick.net"]',
