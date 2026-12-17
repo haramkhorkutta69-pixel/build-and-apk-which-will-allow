@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StreamKiosk</string>
+    <string name="admin_title">Admin Panel</string>
+    <string name="admin_subtitle">Local URL, AdBlock &amp; Kiosk Controls</string>
+    <string name="default_pin_notice">Default Admin PIN is 1234. Change it below for security.</string>
+    <string name="enter_admin_pin">Enter Admin PIN</string>
+    <string name="pin_hint">PIN</string>
+    <string name="unlock">Unlock</string>
+    <string name="cancel">Cancel</string>
+    <string name="wrong_pin">Incorrect PIN</string>
+    <string name="loading_stream">Loading stream…</string>
+    <string name="offline_title">Connection Interrupted</string>
+    <string name="offline_subtitle">Reconnecting automatically…</string>
+    <string name="retry_now">Retry Now</string>
+    <string name="open_admin">Admin</string>
+    <string name="keep_alive_channel_name">StreamKiosk Keep-Alive</string>
+    <string name="keep_alive_notification_title">StreamKiosk Running</string>
+    <string name="keep_alive_notification_text">Keeping WebView stream active and blocking ads locally.</string>
+</resources>
